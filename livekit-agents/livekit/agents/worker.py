@@ -56,6 +56,8 @@ from .utils import http_server, is_given
 from .utils.hw import get_cpu_monitor
 from .version import __version__
 
+import utils.transport
+import utils.session
 ASSIGNMENT_TIMEOUT = 7.5
 UPDATE_STATUS_INTERVAL = 2.5
 UPDATE_LOAD_INTERVAL = 0.5
