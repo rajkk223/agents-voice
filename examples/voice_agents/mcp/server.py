@@ -1,7 +1,5 @@
 from mcp.server.fastmcp import FastMCP
 
-import utils.transport
-import utils.session
 mcp = FastMCP("Demo 🚀")
 
 
